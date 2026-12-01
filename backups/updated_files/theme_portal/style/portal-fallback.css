@@ -1,0 +1,50 @@
+/* Portal Theme Fallback CSS - Purple (#6C006D) & Lemon Green (#8BC34A) */
+:root {
+    --portal-primary: #6C006D;
+    --portal-primary-dark: #4F0050;
+    --portal-primary-soft: #faf2fa;
+    --portal-accent: #8BC34A;
+    --portal-accent-dark: #689F38;
+    --portal-accent-soft: #f4faeb;
+}
+#bitnami-banner { display: none !important; }
+.navbar.fixed-top {
+    border-top: 4px solid #8BC34A !important;
+    border-bottom: 1px solid rgba(108, 0, 109, 0.14) !important;
+}
+.navbar.fixed-top .navbar-brand {
+    font-weight: 800 !important;
+    color: #6C006D !important;
+}
+.navbar.fixed-top .primary-navigation .navigation .nav-link.active {
+    border-bottom: 3px solid #8BC34A !important;
+    color: #6C006D !important;
+    font-weight: 700 !important;
+}
+.btn-primary, #loginbtn {
+    background-color: #6C006D !important;
+    border-color: #6C006D !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    border-radius: 10px !important;
+}
+.btn-primary:hover, .btn-primary:focus, #loginbtn:hover {
+    background-color: #4F0050 !important;
+    border-color: #4F0050 !important;
+}
+a { color: #6C006D; }
+a:hover { color: #4F0050; }
+body.pagelayout-login {
+    background-color: #f8fafc !important;
+    background-image: radial-gradient(circle at 15% 15%, rgba(108, 0, 109, 0.09) 0%, transparent 45%),
+                      radial-gradient(circle at 85% 85%, rgba(139, 195, 74, 0.12) 0%, transparent 45%) !important;
+}
+body.pagelayout-login .login-container {
+    background: #ffffff !important;
+    border-top: 5px solid #6C006D !important;
+    border-bottom: 4px solid #8BC34A !important;
+    border-radius: 16px !important;
+    box-shadow: 0 16px 36px -4px rgba(108, 0, 109, 0.12) !important;
+    padding: 2.5rem !important;
+    max-width: 490px !important;
+}

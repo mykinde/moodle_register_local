@@ -1,0 +1,15 @@
+// Portal Theme Pre-SCSS Variables (Moodle 4.1+ through Moodle 5.0+)
+// Primary Purple: #6C006D | Accent Lemon Green: #8BC34A
+
+$portal-primary: #6C006D !default;
+$portal-primary-dark: #4F0050 !default;
+$portal-primary-light: #f9f0fa !default;
+$portal-accent: #8BC34A !default;
+$portal-accent-dark: #689F38 !default;
+$portal-accent-light: #f1f8e9 !default;
+
+$primary: $portal-primary !default;
+$success: #689F38 !default;
+$link-color: $portal-primary !default;
+$border-radius: 0.5rem !default;
+$border-radius-lg: 0.75rem !default;

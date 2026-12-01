@@ -1,0 +1,32 @@
+<?php
+/**
+ * Local Configuration Override (config.local.php)
+ * -------------------------------------------------------------
+ * Copy this file to 'config.local.php' to override auto-detected
+ * database credentials on any server (Linux / Docker / Windows).
+ *
+ * Values defined here take top priority over Moodle's config.php.
+ */
+
+return [
+    // Database host: '127.0.0.1', 'localhost', or a remote IP/hostname
+    'host'    => '127.0.0.1',
+
+    // Database port: standard MySQL/MariaDB is 3306 on Linux; 3307 on Windows Bitnami
+    'port'    => (PHP_OS_FAMILY === 'Windows' ? 3307 : 3306),
+
+    // Database name (the Moodle database)
+    'dbname'  => 'bitnami_moodle',
+
+    // Database user
+    'user'    => 'bn_moodle',
+
+    // Database password
+    'pass'    => 'd4d050b64e',
+
+    // Moodle table prefix
+    'prefix'  => 'mdl_',
+
+    // Charset
+    'charset' => 'utf8mb4'
+];

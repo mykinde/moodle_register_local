@@ -1,0 +1,186 @@
+// Portal Theme Post-SCSS Rules (Compatible with Moodle 4.1+ and Moodle 5.0+)
+// Color Set: Purple (#6C006D) & Lemon Green (#8BC34A)
+
+:root {
+    --portal-primary: #6C006D;
+    --portal-primary-dark: #4F0050;
+    --portal-primary-soft: #faf2fa;
+    --portal-accent: #8BC34A;
+    --portal-accent-dark: #689F38;
+    --portal-accent-soft: #f4faeb;
+}
+
+// Hide Bitnami floating corner banner across Moodle
+#bitnami-banner {
+    display: none !important;
+}
+
+// Top Primary Navigation Bar styling
+.navbar.fixed-top {
+    border-top: 4px solid var(--portal-accent) !important;
+    border-bottom: 1px solid rgba(108, 0, 109, 0.14) !important;
+    box-shadow: 0 2px 12px rgba(108, 0, 109, 0.06) !important;
+
+    .navbar-brand {
+        font-weight: 800;
+        color: var(--portal-primary) !important;
+    }
+
+    .primary-navigation .navigation .nav-link.active {
+        border-bottom: 3px solid var(--portal-accent) !important;
+        color: var(--portal-primary) !important;
+        font-weight: 700;
+    }
+}
+
+// Primary & Secondary Buttons
+.btn-primary {
+    background-color: var(--portal-primary) !important;
+    border-color: var(--portal-primary) !important;
+    color: #ffffff !important;
+    font-weight: 700;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(108, 0, 109, 0.22);
+    transition: all 0.18s ease;
+
+    &:hover,
+    &:focus {
+        background-color: var(--portal-primary-dark) !important;
+        border-color: var(--portal-primary-dark) !important;
+        box-shadow: 0 6px 16px rgba(108, 0, 109, 0.3);
+    }
+}
+
+.portal-btn-accent {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--portal-accent) !important;
+    border: 2px solid var(--portal-accent-dark) !important;
+    color: #1a2e05 !important;
+    font-weight: 800 !important;
+    border-radius: 10px !important;
+    padding: 0.75rem 1.25rem !important;
+    text-decoration: none !important;
+    transition: all 0.18s ease !important;
+
+    &:hover,
+    &:focus {
+        background-color: var(--portal-accent-dark) !important;
+        color: #ffffff !important;
+        transform: translateY(-1px);
+    }
+}
+
+// Course Cards & Dashboard Blocks
+.card,
+.dashboard-card {
+    border-radius: 12px !important;
+    border: 1px solid #e2e8f0 !important;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04) !important;
+}
+
+// Login Page Layout (Moodle 4.x & 5.x unified)
+body.pagelayout-login {
+    background-color: #f8fafc !important;
+    background-image: radial-gradient(circle at 15% 15%, rgba(108, 0, 109, 0.09) 0%, transparent 45%),
+                      radial-gradient(circle at 85% 85%, rgba(139, 195, 74, 0.12) 0%, transparent 45%) !important;
+
+    .login-container {
+        background: #ffffff !important;
+        border-top: 5px solid var(--portal-primary) !important;
+        border-bottom: 4px solid var(--portal-accent) !important;
+        border-left: 1px solid #e2e8f0 !important;
+        border-right: 1px solid #e2e8f0 !important;
+        border-radius: 16px !important;
+        box-shadow: 0 16px 36px -4px rgba(108, 0, 109, 0.12), 0 4px 12px -2px rgba(15, 23, 42, 0.05) !important;
+        padding: 2.5rem !important;
+        max-width: 490px !important;
+    }
+
+    .login-heading {
+        color: var(--portal-primary) !important;
+        font-weight: 800 !important;
+    }
+
+    .form-control,
+    .form-control-lg {
+        border-radius: 10px !important;
+        border: 1px solid #cbd5e1 !important;
+        padding: 0.75rem 1rem !important;
+
+        &:focus {
+            border-color: var(--portal-primary) !important;
+            box-shadow: 0 0 0 3px rgba(108, 0, 109, 0.16) !important;
+        }
+    }
+}
+
+.custom-matric-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    background: var(--portal-primary-soft);
+    border: 1px solid rgba(108, 0, 109, 0.22);
+    border-left: 4px solid var(--portal-primary);
+    color: #3b003b;
+    padding: 0.85rem 1rem;
+    border-radius: 10px;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    margin-bottom: 1.25rem;
+
+    code {
+        background: rgba(139, 195, 74, 0.25);
+        color: #2e002f;
+        padding: 1px 6px;
+        border-radius: 4px;
+        font-weight: 700;
+    }
+}
+
+.custom-login-register-card {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+.custom-register-badge {
+    display: inline-block;
+    background: var(--portal-accent-soft);
+    color: #33691E;
+    border: 1px solid var(--portal-accent);
+    font-size: 0.725rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 2px 10px;
+    border-radius: 9999px;
+    margin-bottom: 0.5rem;
+}
+
+.custom-btn-register {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    background: var(--portal-accent) !important;
+    color: #1a2e05 !important;
+    border: 1px solid var(--portal-accent-dark) !important;
+    border-radius: 10px !important;
+    padding: 0.78rem 1.25rem !important;
+    font-weight: 800 !important;
+    font-size: 0.95rem !important;
+    text-decoration: none !important;
+    box-shadow: 0 4px 12px rgba(139, 195, 74, 0.3) !important;
+    transition: all 0.18s ease !important;
+
+    &:hover {
+        background: var(--portal-accent-dark) !important;
+        color: #ffffff !important;
+        transform: translateY(-1px);
+    }
+}
